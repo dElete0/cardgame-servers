@@ -136,7 +136,8 @@ ls /opt/cardgame-server        # 应该看到 Bin  Config  start.sh  README.md</
   <li>
     <p>写成系统服务，让它一直挂着、开机自启、崩了自己拉起来：</p>
     <pre><code>sudo useradd -r -s /usr/sbin/nologin cardgame 2&gt;/dev/null
-sudo chown -R cardgame:cardgame /opt/cardgame-server</code></pre>
+sudo chown -R cardgame:cardgame /opt/cardgame-server
+sudo chmod +x /opt/cardgame-server/Bin/App      # 第 4 步手动跑过一次的话已经有了，补一下不碍事</code></pre>
     <p>新建 <code>/etc/systemd/system/cardgame-server.service</code>（仓库里 <code>systemd/</code> 目录下有现成的）：</p>
     <pre><code>[Unit]
 Description=CardGame Dedicated Server
