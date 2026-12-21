@@ -7,7 +7,7 @@
 | [`index.html`](https://delete0.github.io/cardgame-servers/) | **Linux 部署教程**（架自己的服务器、走隧道、进公开名单、架设官方服务器） |
 | [`official-servers.json`](official-servers.json) | **官方服务器清单**：玩家的游戏进大厅前从网上取这份清单，知道官方服务器有哪几台、默认进哪一台。所以加服务器、换服务器都不用更新游戏 |
 
-Linux 用的服务器程序（`linux-x64`、`linux-arm64` 两个自包含包）在 [Releases](https://github.com/dElete0/cardgame-servers/releases) 里下载。Windows 玩家不用下载：游戏安装目录里自带服务器程序，在游戏里点「服务器」→「把我的电脑设为服务器」即可。
+Linux 用的服务器程序（`linux-x64`、`linux-arm64` 两个自包含包）在 [Releases](https://github.com/dElete0/cardgame-servers/releases) 里下载。Windows 玩家不用下载：游戏安装目录里自带服务器程序，在游戏里点「服务器」→「用这台电脑开服」即可。
 
 ## 游戏从哪里取清单
 
