@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-22",
+  "updatedAt": "2026-12-23",
   "defaultId": "official-1",
   "servers": [
     { "id": "official-1", "udp": "", "ws": "wss://refinance-evacuee-plutonium.ngrok-free.dev/cardgame-server/", "lan": "", "priority": 0 }
